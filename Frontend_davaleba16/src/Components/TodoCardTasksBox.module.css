@@ -1,0 +1,28 @@
+.tasksItem{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.taskTitle{
+    font-weight: 500;
+    font-size: 18px;
+    color: #0D0D0D;
+}
+
+.taskTime{
+    font-size: 14px;
+    font-weight: 400;
+    color: #888888;
+}
+
+.taskIcons{
+    display: flex;
+    gap: 14px;
+}
+
+.taskIconBtn{
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}

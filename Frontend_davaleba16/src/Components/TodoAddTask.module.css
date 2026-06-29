@@ -1,0 +1,6 @@
+.todoCardTasksBox{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: 36px 29px;
+}

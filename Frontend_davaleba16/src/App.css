@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;;
+}
+
+body {
+  height: 100vh;
+  background-color: #eeeeee;
+  display: flex;
+}
+
+#root {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.mainDiv{
+  max-width: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 296px;
+}
+
+@media (max-width: 1000px){
+  .mainDiv{
+  flex-direction: column;
+  gap: 50px;
+}
+
+}
