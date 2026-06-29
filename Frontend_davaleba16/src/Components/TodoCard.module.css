@@ -1,5 +1,5 @@
 .todoCard{
-    min-width: 430px;
+    width: 430px;
     height: 636px;
     overflow-y: scroll;
     border-radius: 10px;
